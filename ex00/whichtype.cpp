@@ -6,13 +6,13 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/01 13:42:01 by asando            #+#    #+#             */
-/*   Updated: 2026/10/02 20:51:45 by asando           ###   ########.fr       */
+/*   Updated: 2026/10/02 20:53:06 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ScalarConverter.hpp"
 
-bool	isChar(const std::string& str, size_t len) {
+static bool	isChar(const std::string& str, size_t len) {
 	if (len == 1 && !std::isdigit(str[0]))
 		return (true);
 	if (len == 3 && str[0] == '\'' && str[2] == '\'')
@@ -20,7 +20,7 @@ bool	isChar(const std::string& str, size_t len) {
 	return (false);
 }
 
-bool	isInt(const std::string& str, size_t len) {
+static bool	isInt(const std::string& str, size_t len) {
 	bool	hasSign = false;
 	int		i = 0;
 
@@ -40,14 +40,14 @@ bool	isInt(const std::string& str, size_t len) {
 	return (true);
 }
 
-bool	isSpecial(const std::string& str) {
+static bool	isSpecial(const std::string& str) {
 	if (str == "nan" || str == "-inf" || str == "+inf" ||
 			str == "nanf" || str == "-inff" || str == "+inff")
 		return (true);
 	return (false);
 }
 
-bool	isFloat(const std::string& str, size_t len, size_t dotPos) {
+static bool	isFloat(const std::string& str, size_t len, size_t dotPos) {
 	for (int i = dotPos - 1; i >= 0; i--) {
 		if (i != 0 && !std::isdigit(str[i]))
 			return (false);
