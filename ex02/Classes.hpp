@@ -6,12 +6,12 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 13:54:37 by asando            #+#    #+#             */
-/*   Updated: 2026/11/12 13:55:27 by asando           ###   ########.fr       */
+/*   Updated: 2026/11/12 14:09:48 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef BASE_HPP
-# define BASE_HPP
+#ifndef CLASSES_HPP
+# define CLASSES_HPP
 
 class Base {
 	public:
