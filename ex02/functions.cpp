@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 13:59:12 by asando            #+#    #+#             */
-/*   Updated: 2026/11/12 14:31:14 by asando           ###   ########.fr       */
+/*   Updated: 2026/11/12 15:00:51 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,19 +41,19 @@ void	identify(Base& p) {
 		(void)dynamic_cast<A&>(p);
 		std::cout << "A" << std::endl;
 		return ;
-	} catch (std::bad_cast&) {}
+	} catch (...) {}
 
 	try {
 		(void)dynamic_cast<B&>(p);
 		std::cout << "B" << std::endl;
 		return ;
-	} catch (std::bad_cast&) {}
+	} catch (...) {}
 
 	try {
 		(void)dynamic_cast<C&>(p);
 		std::cout << "C" << std::endl;
 		return ;
-	} catch (std::bad_cast&) {}
+	} catch (...) {}
 
 	std::cout << "Unknown type!" << std::endl;
 }
