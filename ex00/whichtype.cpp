@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/01 13:42:01 by asando            #+#    #+#             */
-/*   Updated: 2026/10/02 20:53:06 by asando           ###   ########.fr       */
+/*   Updated: 2026/11/12 16:43:03 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,9 @@ static bool	isInt(const std::string& str, size_t len) {
 	}
 	if ((hasSign && len > 11) || (!hasSign && len > 10))
 		return (false);
-	if (str[i] == '0' && len > i + 1)
+	if (str[i] == '0' && len > i + 1 && !hasSign)
+		return (false);
+	if (str[1] == '0' && hasSign)
 		return (false);
 	while (str[i]) {
 		if (!std::isdigit(str[i]))
@@ -57,7 +59,7 @@ static bool	isFloat(const std::string& str, size_t len, size_t dotPos) {
 	for (int i = dotPos + 1; i < len; i++) {
 		if (i != len - 1 && !std::isdigit(str[i]))
 			return (false);
-		if (i == len - 1 && str[i] != 'f')
+		if (i == len - 1 && str[i] != 'f' && str[i] != 'F')
 			return (false);
 	}
 	return (true);

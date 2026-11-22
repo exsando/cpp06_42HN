@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/01 11:42:19 by asando            #+#    #+#             */
-/*   Updated: 2026/10/01 21:09:54 by asando           ###   ########.fr       */
+/*   Updated: 2026/11/12 16:43:02 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,9 +27,9 @@ typedef enum e_type {
 
 class ScalarConverter {
 	private:
-		ScalarConverter(void);
-		ScalarConverter(const ScalarConverter& other);
-		ScalarConverter& operator=(const ScalarConverter& rhs);
+		ScalarConverter(void) = delete;
+		ScalarConverter(const ScalarConverter& other) = delete;
+		ScalarConverter& operator=(const ScalarConverter& rhs) = delete;
 		~ScalarConverter(void);
 
 	public:
@@ -37,5 +37,12 @@ class ScalarConverter {
 };
 
 t_type	whichType(const std::string& str, size_t len);
+char	convertToChar(std::string& str, size_t len, t_type inputType);
+int		convertToDouble(std::string& str, size_t len, t_type inputType);
+int		convertToFloat(std::string& str, size_t len, t_type inputType);
+int		convertToInt(std::string& str, size_t len, t_type inputType);
+char	convertToChar(std::string& str, size_t len, t_type inputType);
+void	converter(std::string& str);
+
 
 #endif
