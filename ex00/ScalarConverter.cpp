@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/02 20:53:40 by asando            #+#    #+#             */
-/*   Updated: 2026/10/03 20:50:57 by asando           ###   ########.fr       */
+/*   Updated: 2026/11/22 16:39:33 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,4 +44,10 @@ void	ScalarConverter::convert(std::string& str) {
 			break;
 	}
 	return ;
+}
+
+static bool isChar(const std::string& str) {
+	if (str.length() == 3 && str[0] == '\'' && str[2] == '\'')
+		return (true);
+
 }
