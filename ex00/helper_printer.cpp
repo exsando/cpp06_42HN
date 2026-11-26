@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   printer.cpp                                        :+:      :+:    :+:   */
+/*   helper_printer.cpp                                 :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 16:41:35 by asando            #+#    #+#             */
-/*   Updated: 2026/11/26 14:13:05 by asando           ###   ########.fr       */
+/*   Updated: 2026/11/26 14:22:03 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,4 +40,13 @@ void printDoubleValue(double value) {
 	std::cout << std::endl;
 }
 
+void printSpecialValue(const std::string& input) {
+	std::string value = input;
+	if (value[value.length() - 1] == 'f')
+		value.erase(value.length() - 1);
 
+	std::cout << "char: impossible" << std::endl;
+	std::cout << "int: impossible" << std::endl;
+	std::cout << "float: " << value << "f" << std::endl;
+	std::cout << "double: " << value << std::endl;
+}

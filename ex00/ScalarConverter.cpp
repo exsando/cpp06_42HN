@@ -6,11 +6,12 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/02 20:53:40 by asando            #+#    #+#             */
-/*   Updated: 2026/11/26 14:07:36 by asando           ###   ########.fr       */
+/*   Updated: 2026/11/26 14:17:39 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ScalarConverter.hpp"
+#include "helper.hpp"
 
 ScalarConverter::~ScalarConverter() {}
 
