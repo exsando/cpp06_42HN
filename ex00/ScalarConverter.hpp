@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/01 11:42:19 by asando            #+#    #+#             */
-/*   Updated: 2026/11/12 16:43:02 by asando           ###   ########.fr       */
+/*   Updated: 2026/11/26 14:05:49 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,6 @@
 # define SCALARCONVERTER_HPP
 
 # include <string>
-# include <limits>
 
 typedef enum e_type {
 	T_CHAR = 0,
