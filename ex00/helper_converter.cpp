@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 13:06:41 by asando            #+#    #+#             */
-/*   Updated: 2026/11/26 14:20:17 by asando           ###   ########.fr       */
+/*   Updated: 2026/11/26 14:42:29 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -47,7 +47,7 @@ void convertFromInt(int value) {
 	printDoubleValue(static_cast<double>(value));
 }
 
-void convertFormFloat(float value) {
+void convertFromFloat(float value) {
 	if (canConvertToChar(value))
 		printCharValue(static_cast<char>(value));
 	else

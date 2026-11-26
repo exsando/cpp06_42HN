@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 14:10:00 by asando            #+#    #+#             */
-/*   Updated: 2026/11/26 14:17:03 by asando           ###   ########.fr       */
+/*   Updated: 2026/11/26 14:42:14 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,12 +26,15 @@ typedef enum e_type {
 
 void convertFromChar(char value);
 void convertFromInt(int value);
-void convertFormFloat(float value);
+void convertFromFloat(float value);
 void convertFromDouble(double value);
+
 void printCharValue(char value);
 void printIntValue(int value);
 void printFloatValue(float value);
 void printDoubleValue(double value);
+void printSpecialValue(const std::string& input);
+
 t_type	whichType(const std::string& str, size_t len);
 
 #endif
