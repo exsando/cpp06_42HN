@@ -6,11 +6,11 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/01 13:42:01 by asando            #+#    #+#             */
-/*   Updated: 2026/11/12 16:43:03 by asando           ###   ########.fr       */
+/*   Updated: 2026/11/26 15:49:15 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ScalarConverter.hpp"
+#include "helper.hpp"
 
 static bool	isChar(const std::string& str, size_t len) {
 	if (len == 1 && !std::isdigit(str[0]))
@@ -28,11 +28,7 @@ static bool	isInt(const std::string& str, size_t len) {
 		hasSign = true;
 		i++;
 	}
-	if ((hasSign && len > 11) || (!hasSign && len > 10))
-		return (false);
-	if (str[i] == '0' && len > i + 1 && !hasSign)
-		return (false);
-	if (str[1] == '0' && hasSign)
+	if (str[i] == '0' && len > 1)
 		return (false);
 	while (str[i]) {
 		if (!std::isdigit(str[i]))
@@ -59,7 +55,7 @@ static bool	isFloat(const std::string& str, size_t len, size_t dotPos) {
 	for (int i = dotPos + 1; i < len; i++) {
 		if (i != len - 1 && !std::isdigit(str[i]))
 			return (false);
-		if (i == len - 1 && str[i] != 'f' && str[i] != 'F')
+		if (i == len - 1 && str[i] != 'f')
 			return (false);
 	}
 	return (true);

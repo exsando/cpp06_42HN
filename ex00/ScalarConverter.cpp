@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/02 20:53:40 by asando            #+#    #+#             */
-/*   Updated: 2026/11/26 14:56:19 by asando           ###   ########.fr       */
+/*   Updated: 2026/11/26 16:03:29 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,10 +33,13 @@ void	ScalarConverter::convert(std::string& str) {
 
 	if (inputType == T_CHAR) {
 		char	value;
-		if (str.length() == 3)
+		if (len == 3)
 			value = str[1];
 		else
 			value = str[0];
+
+		convertFromChar(value);
+		return ;
 	}
 
 	if (inputType == T_INT) {

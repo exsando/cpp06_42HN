@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/01 11:42:19 by asando            #+#    #+#             */
-/*   Updated: 2026/11/26 14:17:15 by asando           ###   ########.fr       */
+/*   Updated: 2026/11/26 15:09:10 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,6 +25,4 @@ class ScalarConverter {
 	public:
 		static void	convert(std::string& str);
 };
-
-void	converter(std::string& str);
 #endif
