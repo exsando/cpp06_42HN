@@ -6,7 +6,7 @@
 #    By: asando <asando@student.42.fr>              +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/03 12:30:19 by asando            #+#    #+#              #
-#    Updated: 2026/12/03 12:42:36 by asando           ###   ########.fr        #
+#    Updated: 2026/12/03 12:45:13 by asando           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -24,7 +24,7 @@ SRC_FILE := helper_printer.cpp helper_converter.cpp whichtype.cpp \
 SRCS := $(addprefix $(SRC_DIR)/, $(SRC_FILE))
 OBJS := $(SRCS:$(SRC_DIR)/%.cpp=$(OBJ_DIR)/%.o)
 
-NAME := scalarconverter
+NAME := convert
 
 all: $(NAME)
 
