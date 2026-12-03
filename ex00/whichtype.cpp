@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/01 13:42:01 by asando            #+#    #+#             */
-/*   Updated: 2026/11/26 15:49:15 by asando           ###   ########.fr       */
+/*   Updated: 2026/12/03 13:18:19 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,11 +21,9 @@ static bool	isChar(const std::string& str, size_t len) {
 }
 
 static bool	isInt(const std::string& str, size_t len) {
-	bool	hasSign = false;
 	int		i = 0;
 
 	if (str[0] == '+' || str[0] == '-') {
-		hasSign = true;
 		i++;
 	}
 	if (str[i] == '0' && len > 1)
@@ -52,7 +50,7 @@ static bool	isFloat(const std::string& str, size_t len, size_t dotPos) {
 		if (i == 0 && (str[i] != '-' && str[i] != '+' && !std::isdigit(str[i])))
 			return (false);
 	}
-	for (int i = dotPos + 1; i < len; i++) {
+	for (size_t i = dotPos + 1; i < len; i++) {
 		if (i != len - 1 && !std::isdigit(str[i]))
 			return (false);
 		if (i == len - 1 && str[i] != 'f')
@@ -61,7 +59,7 @@ static bool	isFloat(const std::string& str, size_t len, size_t dotPos) {
 	return (true);
 }
 
-t_type	whichType(std::string& str, size_t len) {
+t_type	whichType(const std::string& str, size_t len) {
 	size_t	dotPos = str.find('.');
 	size_t	fPos = str.find('f');
 

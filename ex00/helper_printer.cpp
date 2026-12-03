@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 16:41:35 by asando            #+#    #+#             */
-/*   Updated: 2026/11/26 15:43:39 by asando           ###   ########.fr       */
+/*   Updated: 2026/12/03 13:28:27 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ void printCharValue(char value) {
 	if (std::isprint(static_cast<char>(value)))
 		std::cout << "char: '" << value << "'" << std::endl;
 	else
-		std::cout << "char: '" << value << "'" << std::endl;
+		std::cout << "char: Non displayable" << std::endl;
 	return ;
 }
 
@@ -43,6 +43,8 @@ void printDoubleValue(double value) {
 void printSpecialValue(const std::string& input) {
 	std::string value = input;
 	if (value[value.length() - 1] == 'f' && value[value.length() - 2] == 'f')
+		value.erase(value.length() - 1);
+	else if (value == "nanf")
 		value.erase(value.length() - 1);
 
 	std::cout << "char: impossible" << std::endl;

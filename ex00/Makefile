@@ -6,22 +6,22 @@
 #    By: asando <asando@student.42.fr>              +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/03 12:30:19 by asando            #+#    #+#              #
-#    Updated: 2026/12/03 12:45:13 by asando           ###   ########.fr        #
+#    Updated: 2026/12/03 13:09:07 by asando           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 CC := c++
-CFLAG = c++98
+CFLAG = c++17
 FLAGS := -Wall -Wextra -Werror -std=$(CFLAG)
 
 INCLUDE := .
 SRC_DIR := .
 OBJ_DIR := obj
 
-SRC_FILE := helper_printer.cpp helper_converter.cpp whichtype.cpp \
-			ScalarConverter.cpp
+SRC_FILES := helper_printer.cpp helper_converter.cpp whichtype.cpp \
+			ScalarConverter.cpp main.cpp
 
-SRCS := $(addprefix $(SRC_DIR)/, $(SRC_FILE))
+SRCS := $(addprefix $(SRC_DIR)/, $(SRC_FILES))
 OBJS := $(SRCS:$(SRC_DIR)/%.cpp=$(OBJ_DIR)/%.o)
 
 NAME := convert

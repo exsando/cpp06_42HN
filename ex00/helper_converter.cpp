@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 13:06:41 by asando            #+#    #+#             */
-/*   Updated: 2026/11/26 16:03:30 by asando           ###   ########.fr       */
+/*   Updated: 2026/12/03 14:06:22 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,7 +37,6 @@ void convertFromChar(char value) {
 	printDoubleValue(static_cast<double>(value));
 }
 
-//TODO: not displayable should be detected
 void convertFromInt(int value) {
 	if (value >= CHAR_MIN && value <= CHAR_MAX)
 		printCharValue(static_cast<char>(value));
