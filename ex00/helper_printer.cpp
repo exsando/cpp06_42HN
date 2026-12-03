@@ -6,11 +6,12 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 16:41:35 by asando            #+#    #+#             */
-/*   Updated: 2026/12/03 13:28:27 by asando           ###   ########.fr       */
+/*   Updated: 2026/12/03 15:00:43 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <iostream>
+#include <sstream>
 #include <cmath>
 
 void printCharValue(char value) {
@@ -34,10 +35,15 @@ void printFloatValue(float value) {
 }
 
 void printDoubleValue(double value) {
-	std::cout << "double: " << value;
-	if (std::isfinite(value) && value == static_cast<long long>(value))
-		std::cout << ".0";
-	std::cout << std::endl;
+	std::ostringstream oss;
+	oss << value;
+	std::string result = oss.str();
+
+	if (result.find('.') == std::	string::npos && 
+		result.find('e') == std::string::npos &&
+		result.find('E' == std::string::npos))
+		result += ".0";
+	std::cout << "double: " << result << std::endl;
 }
 
 void printSpecialValue(const std::string& input) {

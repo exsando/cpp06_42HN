@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/01 13:42:01 by asando            #+#    #+#             */
-/*   Updated: 2026/12/03 13:18:19 by asando           ###   ########.fr       */
+/*   Updated: 2026/12/03 15:24:08 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -63,6 +63,8 @@ t_type	whichType(const std::string& str, size_t len) {
 	size_t	dotPos = str.find('.');
 	size_t	fPos = str.find('f');
 
+	if (dotPos == 0)
+		return (T_INVALID);
 	if (dotPos == std::string::npos) {
 		if (isChar(str, len))
 			return (T_CHAR);

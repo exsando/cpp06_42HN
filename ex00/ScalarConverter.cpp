@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/02 20:53:40 by asando            #+#    #+#             */
-/*   Updated: 2026/12/03 13:04:47 by asando           ###   ########.fr       */
+/*   Updated: 2026/12/03 15:24:03 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -63,7 +63,9 @@ void	ScalarConverter::convert(std::string& str) {
 		errno = 0;
 		char *end;
 
-		float value = std::strtof(str.c_str(), &end);
+		std::string number = str.substr(0, str.length() - 1);
+
+		float value = std::strtof(number.c_str(), &end);
 		if (errno == ERANGE || *end != '\0') {
 			std::cout << "char: impossible" << std::endl;
 			std::cout << "int: impossible" << std::endl;
@@ -79,7 +81,7 @@ void	ScalarConverter::convert(std::string& str) {
 		errno = 0;
 		char *end;
 
-		float value = std::strtod(str.c_str(), &end);
+		double value = std::strtod(str.c_str(), &end);
 		if (errno == ERANGE || *end != '\0') {
 			std::cout << "char: impossible" << std::endl;
 			std::cout << "int: impossible" << std::endl;

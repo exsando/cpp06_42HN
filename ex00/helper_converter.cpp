@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 13:06:41 by asando            #+#    #+#             */
-/*   Updated: 2026/12/03 14:06:22 by asando           ###   ########.fr       */
+/*   Updated: 2026/12/03 14:44:14 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -72,6 +72,6 @@ void convertFromDouble(double value) {
 	if (std::isfinite(value) && std::fabs(value) <= std::numeric_limits<float>::max())
 		printFloatValue(static_cast<float>(value));
 	else
-		std::cout << "int: impossible" << std::endl;
+		std::cout << "float: impossible" << std::endl;
 	printDoubleValue(value);
 }
