@@ -6,7 +6,7 @@
 /*   By: asando <asando@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 16:41:35 by asando            #+#    #+#             */
-/*   Updated: 2026/12/03 15:00:43 by asando           ###   ########.fr       */
+/*   Updated: 2026/12/07 16:07:22 by asando           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,10 +15,10 @@
 #include <cmath>
 
 void printCharValue(char value) {
-	if (std::isprint(static_cast<char>(value)))
+	if (std::isprint(value))
 		std::cout << "char: '" << value << "'" << std::endl;
 	else
-		std::cout << "char: Non displayable" << std::endl;
+		std::cout << "char: non displayable" << std::endl;
 	return ;
 }
 
